@@ -391,6 +391,20 @@ main {
   font-weight: 900;
 }
 
+.note-link {
+  display: inline-flex;
+  width: fit-content;
+  margin-top: 10px;
+  padding: 8px 10px;
+  background: #f3e6da;
+  border: 1px solid #e2c8b7;
+  border-radius: 8px;
+  color: var(--coral);
+  text-decoration: none;
+  font-size: 0.86rem;
+  font-weight: 900;
+}
+
 .place-card p {
   margin: 7px 0 0;
 }

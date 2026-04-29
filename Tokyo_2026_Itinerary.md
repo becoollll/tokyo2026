@@ -123,13 +123,13 @@ Google Maps：[Almont Hotel Nippori](https://www.google.com/maps/search/?api=1&q
 
 ### 建議路線
 
-飯店 -> 銀座花山烏冬 -> 銀座採買：茅乃舍 / 一保堂銀座三越 / Ginza Loft / UNIQLO TOKYO / 松榮堂 -> 札の辻橋拍東京鐵塔 -> 香彩堂広尾店 -> 代官山/惠比壽 -> 新宿伊吹 -> 飯店
+飯店 -> 一保堂茶舗銀座三越店排隊 -> 銀座採買：茅乃舍 / Ginza Loft / UNIQLO TOKYO / 松榮堂 -> 銀座花山烏冬 -> 札の辻橋拍東京鐵塔 -> 香彩堂広尾店 -> 代官山/惠比壽 -> 新宿伊吹 -> 飯店
 
 ### 區塊行程
 
 | 區塊 | 行程 |
 |---|---|
-| 上午 | 銀座集中採買：茅乃舍銀座店、一保堂銀座三越店、松榮堂銀座店、Ginza Loft、UNIQLO TOKYO |
+| 上午 | 先到一保堂茶舗銀座三越店排隊，再接銀座集中採買：茅乃舍銀座店、松榮堂銀座店、Ginza Loft、UNIQLO TOKYO |
 | 午餐 | 五代目 花山烏冬銀座店；熱門店，建議午餐開店前後到場排隊或先抽整理券 |
 | 下午 | 札の辻橋拍白天東京鐵塔，接香彩堂広尾店，再去代官山/惠比壽生活雜貨 |
 | 晚餐 | 新宿伊吹壽喜燒；你會先訂位 |
@@ -143,7 +143,7 @@ Google Maps：[Almont Hotel Nippori](https://www.google.com/maps/search/?api=1&q
 | 東京鐵塔 | 若想進塔可加，但會壓縮 Day 3 | 展望台通常 09:00-23:00 | [Tokyo Tower](https://www.google.com/maps/search/?api=1&query=Tokyo+Tower) |
 | 五代目 花山烏冬 銀座店 | 午餐，寬麵烏冬 | 平日 11:00-15:30、17:30-21:30 | [Godaime Hanayama Udon Ginza](https://www.google.com/maps/search/?api=1&query=Godaime+Hanayama+Udon+Ginza) |
 | Tokyo Ginza Kayanoya | 茅乃舍銀座旗艦店、限定品 | 11:00-20:00 | [Tokyo Ginza Kayanoya](https://www.google.com/maps/search/?api=1&query=Tokyo+Ginza+Kayanoya) |
-| 一保堂茶舗 銀座三越店 | 一保堂抹茶、茶包、伴手禮 | 約 10:30-20:00 | [Ippodo Tea Ginza Mitsukoshi](https://www.google.com/maps/search/?api=1&query=%E4%B8%80%E4%BF%9D%E5%A0%82+%E9%8A%80%E5%BA%A7%E4%B8%89%E8%B6%8A) |
+| 一保堂茶舗 銀座三越店 | 一保堂抹茶、茶包、伴手禮；9:30 前先到銀座地鐵站 B1 A7 出口附近的三越百貨入口排隊，10:00 專人引導下電梯進一保堂隊列。[網友排隊說明](http://xhslink.com/o/60XuaYEWtr3) | 銀座三越 10:00 開店，店鋪營業時間出發前再確認 | [Ippodo Tea Ginza Mitsukoshi](https://www.google.com/maps/search/?api=1&query=%E4%B8%80%E4%BF%9D%E5%A0%82+%E9%8A%80%E5%BA%A7%E4%B8%89%E8%B6%8A) |
 | Ginza Loft | 美妝、文具、生活用品、香氛 | 出發前再確認 | [Ginza Loft](https://www.google.com/maps/search/?api=1&query=Ginza+Loft) |
 | UNIQLO TOKYO | 素 T、內褲、衣物；指定去你給的東京旗艦店 | 11:00-21:00 | [UNIQLO TOKYO](https://maps.app.goo.gl/P1tHdfo8QN5HKAyA8?g_st=ic) |
 | 松榮堂 銀座店 | 線香、匂い袋、香氛 | 平日 10:00-19:00，週末/假日到 18:00 | [Shoyeido Ginza](https://www.google.com/maps/search/?api=1&query=Shoyeido+Ginza) |
