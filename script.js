@@ -86,7 +86,7 @@ document.querySelectorAll("#shopping input[data-save]").forEach((input) => {
 
 const dayPlaceMap = {
   day1: [[0], [1], [], []],
-  day2: [[0, 1, 2], [], [3, 4, 5, 6, 7], [8]],
+  day2: [[0, 1, 2, 3], [4], [5, 6, 7, 8, 9], [10]],
   day3: [[0, 3, 4, 5, 6], [1, 2], [7, 8, 9, 10], [11]],
   day4: [[0], [1, 2, 3, 4, 5], [6, 7], [8]],
   day5: [[], [], [0, 1, 2], []],

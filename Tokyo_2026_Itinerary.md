@@ -81,7 +81,7 @@ Google Maps：[Almont Hotel Nippori](https://www.google.com/maps/search/?api=1&q
 
 ### 建議路線
 
-飯店 -> 秋葉原 -> 神田明神 -> 上野 Yamashiroya / MUJI -> 御徒町 Don Quijote / Takeya / mont-bell -> 日暮里蛇乃目鮨或簡單晚餐 -> 飯店
+飯店 -> 秋葉原車站 MILK SHOP LUCK 酪 -> 秋葉原短逛 -> 麵屋武藏 武仁午餐 -> 神田明神 -> 上野 Yamashiroya / MUJI -> 御徒町 Don Quijote / Takeya / mont-bell -> 日暮里蛇乃目鮨或簡單晚餐 -> 飯店
 
 如果出發前確認 Aidaya 07/05 週日有開，且臨時想改吃，也可把 Aidaya 放 Day 2 午餐或晚餐；但目前 Aidaya 不列為必吃，只作備案。
 
@@ -89,8 +89,8 @@ Google Maps：[Almont Hotel Nippori](https://www.google.com/maps/search/?api=1&q
 
 | 區塊 | 行程 |
 |---|---|
-| 上午 | 秋葉原 Radio Kaikan / Animate Akihabara 短版，接著神田明神參拜、拍照 |
-| 午餐 | 上野/御徒町附近簡單吃，或把午餐時間留給 Yamashiroya / Ueno Marui / MUJI |
+| 上午 | 秋葉原車站先喝 MILK SHOP LUCK 酪，Radio Kaikan / Animate Akihabara 短版 |
+| 午餐 | 秋葉原吃麵屋武藏 武仁，吃完再接神田明神參拜、拍照 |
 | 下午 | 上野 Yamashiroya、Ueno Marui / MUJI，接御徒町 Don Quijote、Takeya、mont-bell、Ameyoko |
 | 晚餐 | 回日暮里吃蛇乃目鮨；若沒開或客滿，改日暮里附近壽司/居酒屋 |
 | 晚上 | 回飯店放戰利品、整理藥妝與上野購物 |
@@ -104,6 +104,8 @@ Google Maps：[Almont Hotel Nippori](https://www.google.com/maps/search/?api=1&q
 | 神田明神 | 參拜、朱紅神社、電子守護御守 | 境內 24h，EDOCCO 約 09:00-18:00 | [Kanda Myojin](https://www.google.com/maps/search/?api=1&query=Kanda+Myojin) |
 | Akihabara Radio Kaikan | 模型、動漫、卡牌、角色商品 | 約 10:00-20:00，各店不同 | [Akihabara Radio Kaikan](https://www.google.com/maps/search/?api=1&query=Akihabara+Radio+Kaikan) |
 | Animate Akihabara | 動漫、漫畫、角色商品 | 官方 10:00-21:00 | [Animate Akihabara](https://www.google.com/maps/search/?api=1&query=Animate+Akihabara) |
+| MILK SHOP LUCK 酪 秋葉原店 | 牛奶、乳製品飲料 | 出發前確認 | [MILK SHOP LUCK Akihabara](https://www.google.com/maps/search/?api=1&query=MILK+SHOP+LUCK+%E9%85%AA+%E7%A7%8B%E8%91%89%E5%8E%9F%E5%BA%97) |
+| 麵屋武藏 武仁 | Day 2 午餐，拉麵 / 沾麵 | 出發前確認 | [Menya Musashi Bujin Akihabara](https://www.google.com/maps/search/?api=1&query=%E9%BA%B5%E5%B1%8B%E6%AD%A6%E8%94%B5+%E6%AD%A6%E4%BB%81+%E7%A7%8B%E8%91%89%E5%8E%9F) |
 | Aidaya | 非必吃備案 | 約 10:30/11:00-15:00、17:30-20:45 L.O.，出發前再確認 | [Aidaya Ueno](https://www.google.com/maps/search/?api=1&query=Aidaya+Ueno+Tokyo) |
 | Don Quijote 御徒町店 | 藥妝、零食、日用品、免稅、Mintia、蒸汽眼罩 | 09:00-01:00 | [Don Quijote Okachimachi](https://www.google.com/maps/search/?api=1&query=Don+Quijote+Okachimachi) |
 | Takeya 多慶屋 | 藥妝、食品、Panasonic 吹風機、調味料 | 約 09:00-22:00 | [Takeya Okachimachi](https://www.google.com/maps/search/?api=1&query=Takeya+Okachimachi) |
@@ -179,7 +181,7 @@ Google Maps：[Almont Hotel Nippori](https://www.google.com/maps/search/?api=1&q
 
 ### 建議路線
 
-主線：飯店 -> 09:00 明治神宮 / 明治神宮御苑短走 -> 10:00 AFURI 原宿 -> @cosme TOKYO -> 3COINS 原宿本店 -> niko and ... TOKYO -> 沿表參道走到 SHIRO 表參道總店 -> 池袋 Standard Products -> Animate 池袋本店 -> 五感或池袋簡單晚餐 -> 飯店
+主線：飯店 -> 09:00 明治神宮 / 明治神宮御苑短走 -> 10:00 AFURI 原宿 -> @cosme TOKYO -> 3COINS 原宿本店 -> niko and ... TOKYO -> 沿表參道走到 SHIRO 表參道總店 -> 池袋 Standard Products -> Animate 池袋本店 -> 18:30 小皿イタリアン＆生パスタ 五感 池袋店（已收到預約請求 email，等待正式成立）或池袋簡單晚餐 -> 飯店
 
 Aidaya 不列為必吃；如果當天突然很想吃且排隊不誇張，才改成 Aidaya 備案。
 
@@ -190,7 +192,7 @@ Aidaya 不列為必吃；如果當天突然很想吃且排隊不誇張，才改�
 | 上午 | 09:00 明治神宮 / 明治神宮御苑短走；花菖蒲若還有殘花就當 bonus，不為花況硬排 |
 | 午餐 | 10:00 AFURI 原宿。吃完往 @cosme TOKYO、3COINS 原宿本店、niko and ... TOKYO，沿表參道走到 SHIRO |
 | 下午 | 池袋 Standard Products、Animate 池袋本店 |
-| 晚餐 | 池袋五感或池袋簡單吃 |
+| 晚餐 | 18:30 小皿イタリアン＆生パスタ 五感 池袋店，已收到預約請求 email，但尚未確定；若沒確認就池袋簡單吃 |
 | 晚上 | 晚餐後可補 Animate 或池袋周邊；若戰利品多就直接回飯店 |
 
 ### 店家清單
@@ -208,7 +210,7 @@ Aidaya 不列為必吃；如果當天突然很想吃且排隊不誇張，才改�
 | niko and ... TOKYO | 服飾、生活雜貨、選物 | 出發前確認 | [niko and TOKYO](https://www.google.com/maps/search/?api=1&query=niko+and+TOKYO+Harajuku) |
 | Standard Products 池袋 | 生活雜貨、收納、廚房用品、餐具 | 出發前確認 | [Standard Products Ikebukuro](https://www.google.com/maps/search/?api=1&query=Standard+Products+Ikebukuro) |
 | Animate 池袋本店 | 動漫、漫畫、角色商品 | 官方 10:00-21:00 | [Animate Ikebukuro](https://www.google.com/maps/search/?api=1&query=animate+Ikebukuro+Flagship+Store) |
-| 五感 池袋 | 晚餐 | 約 18:00 起 | [Gokan Ikebukuro](https://www.google.com/maps/search/?api=1&query=%E4%BA%94%E6%84%9F+%E6%B1%A0%E8%A2%8B) |
+| 小皿イタリアン＆生パスタ 五感 池袋店 | 晚餐，席のみ 1 名 | 2026/07/07 二 18:30；已收到預約請求 email，但尚未確定，等店家電話或 email 回覆 | [Gokan Ikebukuro Italian](https://www.google.com/maps/search/?api=1&query=%E5%B0%8F%E7%9A%BF%E3%82%A4%E3%82%BF%E3%83%AA%E3%82%A2%E3%83%B3%EF%BC%86%E7%94%9F%E3%83%91%E3%82%B9%E3%82%BF+%E4%BA%94%E6%84%9F+%E6%B1%A0%E8%A2%8B%E5%BA%97) |
 
 ### Day 4 重點購物
 
@@ -326,7 +328,7 @@ Aidaya 不列為必吃；如果當天突然很想吃且排隊不誇張，才改�
 | 伊吹 壽喜燒 | 新宿 | Day 3 晚餐已訂 | 2026/07/06 一 19:30 | AutoReserve 已訂；建議 19:15-19:20 抵達附近，避免超過 15 分鐘遲到 | [Ibuki Sukiyaki Shinjuku](https://www.google.com/maps/search/?api=1&query=Ibuki+Sukiyaki+Shinjuku) |
 | 黒毛和牛とお出汁 日本橋いちり | 日本橋 | Day 3 備案 | 11:00-21:00 | 若伊吹訂不到才考慮 | [Nihonbashi Ichiri](https://www.google.com/maps/search/?api=1&query=%E9%BB%92%E6%AF%9B%E5%92%8C%E7%89%9B%E3%81%A8%E3%81%8A%E5%87%BA%E6%B1%81+%E6%97%A5%E6%9C%AC%E6%A9%8B%E3%81%84%E3%81%A1%E3%82%8A) |
 | 蛇乃目鮨 | 需確認店址 | Day 1/2 備案 | 出發前確認 | 名稱可能有多家，需用收藏連結確認 | [Janome Sushi Tokyo](https://www.google.com/maps/search/?api=1&query=%E8%9B%87%E4%B9%83%E7%9B%AE%E9%AE%A8+Tokyo) |
-| 五感 池袋 | 池袋 | Day 4 晚餐 | 約 18:00 起 | 晚餐放最後最順 | [Gokan Ikebukuro](https://www.google.com/maps/search/?api=1&query=%E4%BA%94%E6%84%9F+%E6%B1%A0%E8%A2%8B) |
+| 小皿イタリアン＆生パスタ 五感 池袋店 | 池袋 | Day 4 晚餐 | 2026/07/07 二 18:30；已收到預約請求 email | 尚未確定；等店家電話或 email，若翌営業日中沒聯絡再直接聯絡店家 | [Gokan Ikebukuro Italian](https://www.google.com/maps/search/?api=1&query=%E5%B0%8F%E7%9A%BF%E3%82%A4%E3%82%BF%E3%83%AA%E3%82%A2%E3%83%B3%EF%BC%86%E7%94%9F%E3%83%91%E3%82%B9%E3%82%BF+%E4%BA%94%E6%84%9F+%E6%B1%A0%E8%A2%8B%E5%BA%97) |
 
 ---
 
@@ -339,7 +341,7 @@ Aidaya 不列為必吃；如果當天突然很想吃且排隊不誇張，才改�
 - 2026/06 下旬確認 mont-bell 御徒町、北村写真機店、Map Camera、Standard Products 池袋營業時間。
 - 每週六 09:00 搶銀座八五下週位置；若沒訂到，Day 3 午餐直接改銀座簡單吃。
 - 2026/07/06 一 19:30 伊吹訂位；當天 19:15-19:20 抵達附近，避免超過 15 分鐘遲到。
-- 2026/06 下旬確認五感池袋是哪一家：義式晚餐店或拉麵五感，避免跑錯。
+- 五感池袋 07/07 18:30 已收到預約請求 email；等待正式成立通知，若翌営業日中沒有 email，再直接聯絡店家。
 - 2026/06 下旬確認神田明神 EDOCCO 與授與所時間；境內通常可 24h 參拜，但買御守需看授與所。
 - 2026/06 下旬確認札の辻橋周邊是否有施工；若天氣不好，Day 3 直接留在銀座採買，不硬去東京鐵塔拍照。
 - 把商品圖片存在手機相簿，藥妝店直接給店員看最快。
