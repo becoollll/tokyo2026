@@ -42,6 +42,8 @@ const imageQueries = {
   carte: "Carte HD cleansing gel product",
   "cle-de-peau": "Cle de Peau Beaute primer product",
   "n2-perfume": "Loft N2 perfume oil product",
+  shiro: "SHIRO fragrance skincare product Japan",
+  hachigo: "Ginza Hachigo ramen",
   kayanoya: "Kayanoya dashi pack product",
   kombu: "塩昆布 日本 商品",
   "egg-sauce": "卵かけご飯 醤油 たれ 商品",
@@ -52,13 +54,19 @@ const imageQueries = {
   "banana-cake": "Tokyo Banana cake product",
   "3coins-box": "3COINS microwave container product",
   "3coins-cup": "3COINS car drink holder product",
+  "3coins-pouch": "3COINS 三つ折り 化粧ポーチ product",
+  "standard-products": "Standard Products Japan lifestyle goods",
+  montbell: "mont-bell Japan outdoor goods",
   "muji-peeler": "MUJI peeler Japan product",
+  "muji-draining-spoon": "無印良品 水切りスプーン product",
   "muji-incense": "MUJI incense Japan product",
   "muji-underwear": "MUJI women boxer shorts product",
+  "muji-period-shorts": "無印良品 サニタリーショーツ ボクサー product",
   "muji-jewelry": "MUJI jewelry storage pouch product",
   panasonic: "Panasonic hair dryer Japan product",
   uniqlo: "UNIQLO Tokyo t-shirt underwear HEATTECH cashmere product",
-  anime: "Yamashiroya Animate Sunshine City anime goods",
+  "camera-shops": "Kitamura Camera Map Camera Shinjuku",
+  anime: "Yamashiroya Animate anime goods",
 };
 
 document.querySelectorAll("#shopping input[data-save]").forEach((input) => {
@@ -78,10 +86,10 @@ document.querySelectorAll("#shopping input[data-save]").forEach((input) => {
 
 const dayPlaceMap = {
   day1: [[0], [1], [], []],
-  day2: [[0, 1, 2], [], [3, 4, 5, 6], [7]],
-  day3: [[0, 2, 3, 4, 5], [1], [6, 7, 8], [9]],
-  day4: [[], [0, 1], [2, 3, 4], [5]],
-  day5: [[], [0, 1, 2], []],
+  day2: [[0, 1, 2], [], [3, 4, 5, 6, 7], [8]],
+  day3: [[0, 3, 4, 5, 6], [1, 2], [7, 8, 9, 10], [11]],
+  day4: [[0], [1, 2, 3, 4, 5], [6, 7], [8]],
+  day5: [[], [], [0, 1, 2], []],
 };
 
 Object.entries(dayPlaceMap).forEach(([dayId, blockMap]) => {
@@ -135,4 +143,23 @@ document.querySelectorAll(".speak-button").forEach((button) => {
     utterance.rate = 0.82;
     window.speechSynthesis.speak(utterance);
   });
+});
+
+const exchangeDialog = document.querySelector(".exchange-dialog");
+const exchangeOpenButton = document.querySelector("[data-exchange-open]");
+const exchangeCloseButton = document.querySelector("[data-exchange-close]");
+
+exchangeOpenButton?.addEventListener("click", () => {
+  if (!exchangeDialog) return;
+  exchangeDialog.showModal();
+});
+
+exchangeCloseButton?.addEventListener("click", () => {
+  exchangeDialog?.close();
+});
+
+exchangeDialog?.addEventListener("click", (event) => {
+  if (event.target === exchangeDialog) {
+    exchangeDialog.close();
+  }
 });

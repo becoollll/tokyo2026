@@ -597,11 +597,32 @@ main {
 
 .flight-pair article,
 .access-steps article,
+.access-steps button,
 .payment-cards article {
   padding: 12px;
   background: var(--surface);
   border: 1px solid var(--line);
   border-radius: 8px;
+}
+
+.access-steps button {
+  width: 100%;
+  color: inherit;
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
+}
+
+.exchange-card {
+  transition: border-color 0.2s ease, box-shadow 0.2s ease, transform 0.2s ease;
+}
+
+.exchange-card:hover,
+.exchange-card:focus-visible {
+  border-color: var(--green);
+  box-shadow: 0 10px 24px rgba(56, 91, 79, 0.14);
+  outline: none;
+  transform: translateY(-1px);
 }
 
 .flight-tag,
@@ -667,6 +688,84 @@ main {
   border-radius: 8px;
   color: var(--coral);
   font-weight: 800;
+}
+
+.exchange-dialog {
+  width: min(calc(100vw - 28px), 620px);
+  padding: 0;
+  background: transparent;
+  border: 0;
+  color: var(--ink);
+}
+
+.exchange-dialog::backdrop {
+  background: rgba(31, 42, 50, 0.42);
+  backdrop-filter: blur(10px);
+}
+
+.exchange-dialog-card {
+  position: relative;
+  display: grid;
+  gap: 14px;
+  padding: 22px;
+  background: rgba(255, 252, 248, 0.96);
+  border: 1px solid rgba(255, 255, 255, 0.7);
+  border-radius: 12px;
+  box-shadow: 0 24px 80px rgba(31, 42, 50, 0.28);
+}
+
+.dialog-close {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  display: inline-grid;
+  place-items: center;
+  width: 38px;
+  height: 38px;
+  background: var(--soft);
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  color: var(--ink);
+  font: inherit;
+  font-size: 1.3rem;
+  font-weight: 900;
+  cursor: pointer;
+}
+
+.dialog-label {
+  margin: 0;
+  color: var(--muted);
+  font-size: 0.78rem;
+  font-weight: 900;
+  text-transform: uppercase;
+}
+
+.exchange-dialog h2 {
+  margin: 0;
+  padding-right: 42px;
+  font-size: 1.45rem;
+}
+
+.exchange-phrase {
+  padding: 14px;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+}
+
+.exchange-phrase span {
+  display: inline-block;
+  margin-bottom: 8px;
+  color: var(--green-dark);
+  font-size: 0.8rem;
+  font-weight: 900;
+}
+
+.exchange-phrase p {
+  margin: 0;
+  font-size: 1.18rem;
+  font-weight: 800;
+  line-height: 1.65;
 }
 
 footer {
