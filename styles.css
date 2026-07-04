@@ -343,6 +343,12 @@ main {
   display: none;
 }
 
+.place-grid {
+  display: grid;
+  gap: 10px;
+  margin-top: 10px;
+}
+
 .place-card {
   padding: 12px;
   background: var(--surface);
@@ -371,9 +377,11 @@ main {
 }
 
 .place-top h4 {
+  min-width: 0;
   margin: 0;
   font-size: 1rem;
   letter-spacing: 0;
+  overflow-wrap: anywhere;
 }
 
 .place-top a,
@@ -804,6 +812,10 @@ footer a {
 
   .time-blocks,
   .info-stack {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .place-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 
